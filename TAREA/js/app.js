@@ -23,5 +23,3 @@ async function mostrarPosts() {
 }
 
 mostrarPosts();
-
-console.log("Tarea Lab 10 lista");
